@@ -1,0 +1,38 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Downloaded datasets: keep only committed partition files
+data/*
+!data/*.npy
+utils/data/
+
+# Experiment outputs
+save/
+results/
+logs/
+checkpoints/
+figs/
+analysis/
+ablation/
+BACC_exl/
+MACC_exl/
+
+# Models and generated reports
+*.pt
+*.pth
+*.ckpt
+*.torch
+*.xlsx
+*.xls
+*.pdf
+*.html
+
+# OS files
+.DS_Store
+Thumbs.db
